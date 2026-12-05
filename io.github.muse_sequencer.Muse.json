@@ -128,8 +128,8 @@
       "sources": [
         {
           "type": "archive",
-          "url": "https://github.com/muse-sequencer/muse/releases/download/4.3.0/muse-4.3.tar.gz",
-          "sha256": "da1b5e766fa1c806bdfcec27a2864b05b9256c8f28d3f0348d43db22c744d4ea"
+          "url": "https://github.com/muse-sequencer/muse/releases/download/4.3.1/muse-4.3.1.tar.gz",
+          "sha256": "784a51a889db10d60d60c4b398b0226487b3f16ad8921891b56d157263c1de75"
         },
         {
             "type": "patch",
