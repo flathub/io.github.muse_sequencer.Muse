@@ -1,9 +1,9 @@
 {
   "app-id": "io.github.muse_sequencer.Muse",
   "runtime": "org.kde.Platform",
-  "runtime-version": "5.15-25.08",
+  "runtime-version": "6.11",
   "sdk": "org.kde.Sdk",
-  "command": "muse4",
+  "command": "muse5",
   "rename-icon": "muse",
   "rename-mime-file": "muse.xml",
   "finish-args": [
@@ -113,7 +113,7 @@
       ]
     },
     {
-      "name": "muse4",
+      "name": "muse5",
       "buildsystem": "cmake-ninja",
       "config-opts": [
           "-DCMAKE_BUILD_TYPE=RelWithDebInfo",
@@ -121,15 +121,15 @@
           "-DCMAKE_BUILD_WITH_INSTALL_RPATH=ON"
       ],
       "post-install": [
-          "mv ${FLATPAK_DEST}/bin/muse4{,.bin}",
-          "install -Dm755 muse4.sh ${FLATPAK_DEST}/bin/muse4",
+          "mv ${FLATPAK_DEST}/bin/muse5{,.bin}",
+          "install -Dm755 muse4.sh ${FLATPAK_DEST}/bin/muse5",
           "install -d /app/extensions/Plugins"
       ],
       "sources": [
         {
           "type": "archive",
-          "url": "https://github.com/muse-sequencer/muse/releases/download/4.3.1/muse-4.3.1.tar.gz",
-          "sha256": "784a51a889db10d60d60c4b398b0226487b3f16ad8921891b56d157263c1de75"
+          "url": "https://github.com/muse-sequencer/muse/releases/download/5.0.0/muse-5.0.tar.gz",
+          "sha256": "42ffe40c48a42e6dae8ae99784a96f3815d498514f8cfc98a1ae7d1eeec5fa8d"
         },
         {
             "type": "patch",
@@ -142,7 +142,7 @@
           "dest-filename": "muse4.sh",
           "commands": [
             "export LV2_PATH=$HOME/.lv2:/app/extensions/Plugins/lv2:/app/lib/lv2",
-            "exec muse4.bin \"$@\""
+            "exec muse5.bin \"$@\""
           ]
         }
       ]
